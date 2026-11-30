@@ -1102,8 +1102,8 @@
     "publish_at": "2026-11-30T18:00:00+01:00",
     "caption_file": "posts/captions/55-ile-hans.txt",
     "approved": true,
-    "published_at": null,
-    "media_id": null,
+    "published_at": "2026-11-30T17:00:45+00:00",
+    "media_id": "18053129306821559",
     "images": [
       {
         "sources": [
@@ -1112,7 +1112,9 @@
         ],
         "credit_page": "https://commons.wikimedia.org/wiki/File:Hans_Island,_2003-08-01,_UTC_2301,_HDMS_Triton,_Commanding_Officer,_Cdr._s.g._Per_Starklint.jpg"
       }
-    ]
+    ],
+    "story_media_id": "18138263803674383",
+    "story_published_at": "2026-11-30T17:01:11+00:00"
   },
   {
     "id": "56-vol-joconde",
