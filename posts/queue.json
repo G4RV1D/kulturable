@@ -1121,8 +1121,8 @@
     "publish_at": "2026-12-01T18:00:00+01:00",
     "caption_file": "posts/captions/56-vol-joconde.txt",
     "approved": true,
-    "published_at": null,
-    "media_id": null,
+    "published_at": "2026-12-01T17:00:50+00:00",
+    "media_id": "17935260336165797",
     "images": [
       {
         "sources": [
@@ -1131,6 +1131,8 @@
         ],
         "credit_page": "https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg"
       }
-    ]
+    ],
+    "story_media_id": "18403444900201060",
+    "story_published_at": "2026-12-01T17:01:11+00:00"
   }
 ]
