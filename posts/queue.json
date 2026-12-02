@@ -1139,7 +1139,7 @@
   "id": "57-escalier-loretto",
   "publish_at": "2026-12-03T18:00:00+01:00",
   "caption_file": "posts/captions/57-escalier-loretto.txt",
-  "approved": false,
+  "approved": true,
   "published_at": null,
   "media_id": null,
   "images": [
@@ -1156,7 +1156,7 @@
   "id": "58-singes-gibraltar",
   "publish_at": "2026-12-04T18:00:00+01:00",
   "caption_file": "posts/captions/58-singes-gibraltar.txt",
-  "approved": false,
+  "approved": true,
   "published_at": null,
   "media_id": null,
   "images": [
@@ -1173,7 +1173,7 @@
   "id": "59-lac-natron",
   "publish_at": "2026-12-05T18:00:00+01:00",
   "caption_file": "posts/captions/59-lac-natron.txt",
-  "approved": false,
+  "approved": true,
   "published_at": null,
   "media_id": null,
   "images": [
@@ -1190,7 +1190,7 @@
   "id": "60-mont-saint-michel",
   "publish_at": "2026-12-06T18:00:00+01:00",
   "caption_file": "posts/captions/60-mont-saint-michel.txt",
-  "approved": false,
+  "approved": true,
   "published_at": null,
   "media_id": null,
   "images": [
@@ -1207,7 +1207,7 @@
   "id": "61-sagrada-familia",
   "publish_at": "2026-12-07T18:00:00+01:00",
   "caption_file": "posts/captions/61-sagrada-familia.txt",
-  "approved": false,
+  "approved": true,
   "published_at": null,
   "media_id": null,
   "images": [
@@ -1224,7 +1224,7 @@
   "id": "62-chateau-bran",
   "publish_at": "2026-12-08T18:00:00+01:00",
   "caption_file": "posts/captions/62-chateau-bran.txt",
-  "approved": false,
+  "approved": true,
   "published_at": null,
   "media_id": null,
   "images": [
@@ -1241,7 +1241,7 @@
   "id": "63-cimetiere-trains",
   "publish_at": "2026-12-09T18:00:00+01:00",
   "caption_file": "posts/captions/63-cimetiere-trains.txt",
-  "approved": false,
+  "approved": true,
   "published_at": null,
   "media_id": null,
   "images": [
