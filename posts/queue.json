@@ -1253,5 +1253,379 @@
     "credit_page": "https://commons.wikimedia.org/wiki/File:02-Train-Cemetery-Uyuni-nX-4.jpg"
    }
   ]
+ },
+ {
+  "id": "64-grand-trou-bleu",
+  "publish_at": "2026-12-10T18:00:00+01:00",
+  "caption_file": "posts/captions/64-grand-trou-bleu.txt",
+  "approved": false,
+  "published_at": null,
+  "media_id": null,
+  "images": [
+   {
+    "sources": [
+     "https://commons.wikimedia.org/wiki/Special:FilePath/Belize_Blue_Hole_%28TMP%29_%2816912331906%29.jpg?width=2400",
+     "https://commons.wikimedia.org/wiki/Special:FilePath/Belize_Blue_Hole_%28TMP%29_%2816912331906%29.jpg"
+    ],
+    "credit_page": "https://commons.wikimedia.org/wiki/File:Belize_Blue_Hole_%28TMP%29_%2816912331906%29.jpg"
+   }
+  ]
+ },
+ {
+  "id": "65-guerre-des-emeus",
+  "publish_at": "2026-12-11T18:00:00+01:00",
+  "caption_file": "posts/captions/65-guerre-des-emeus.txt",
+  "approved": false,
+  "published_at": null,
+  "media_id": null,
+  "images": [
+   {
+    "sources": [
+     "https://commons.wikimedia.org/wiki/Special:FilePath/Emu_1_-_Tidbinbilla.jpg?width=2400",
+     "https://commons.wikimedia.org/wiki/Special:FilePath/Emu_1_-_Tidbinbilla.jpg"
+    ],
+    "credit_page": "https://commons.wikimedia.org/wiki/File:Emu_1_-_Tidbinbilla.jpg"
+   }
+  ]
+ },
+ {
+  "id": "66-geant-cardiff",
+  "publish_at": "2026-12-12T18:00:00+01:00",
+  "caption_file": "posts/captions/66-geant-cardiff.txt",
+  "approved": false,
+  "published_at": null,
+  "media_id": null,
+  "images": [
+   {
+    "sources": [
+     "https://commons.wikimedia.org/wiki/Special:FilePath/The_Cardiff_Giant_%288923364469%29.jpg?width=2400",
+     "https://commons.wikimedia.org/wiki/Special:FilePath/The_Cardiff_Giant_%288923364469%29.jpg"
+    ],
+    "credit_page": "https://commons.wikimedia.org/wiki/File:The_Cardiff_Giant_%288923364469%29.jpg"
+   }
+  ]
+ },
+ {
+  "id": "67-incendie-londres",
+  "publish_at": "2026-12-13T18:00:00+01:00",
+  "caption_file": "posts/captions/67-incendie-londres.txt",
+  "approved": false,
+  "published_at": null,
+  "media_id": null,
+  "images": [
+   {
+    "sources": [
+     "https://commons.wikimedia.org/wiki/Special:FilePath/Verschuier-fire.jpg?width=2400",
+     "https://commons.wikimedia.org/wiki/Special:FilePath/Verschuier-fire.jpg"
+    ],
+    "credit_page": "https://commons.wikimedia.org/wiki/File:Verschuier-fire.jpg"
+   }
+  ]
+ },
+ {
+  "id": "68-okunoshima",
+  "publish_at": "2026-12-14T18:00:00+01:00",
+  "caption_file": "posts/captions/68-okunoshima.txt",
+  "approved": false,
+  "published_at": null,
+  "media_id": null,
+  "images": [
+   {
+    "sources": [
+     "https://commons.wikimedia.org/wiki/Special:FilePath/Rabbits_of_Okunoshima%2C_March_2019.jpg?width=2400",
+     "https://commons.wikimedia.org/wiki/Special:FilePath/Rabbits_of_Okunoshima%2C_March_2019.jpg"
+    ],
+    "credit_page": "https://commons.wikimedia.org/wiki/File:Rabbits_of_Okunoshima%2C_March_2019.jpg"
+   }
+  ]
+ },
+ {
+  "id": "69-codex-gigas",
+  "publish_at": "2026-12-15T18:00:00+01:00",
+  "caption_file": "posts/captions/69-codex-gigas.txt",
+  "approved": false,
+  "published_at": null,
+  "media_id": null,
+  "images": [
+   {
+    "sources": [
+     "https://commons.wikimedia.org/wiki/Special:FilePath/Codex_Gigas_fol_290r_Devil.jpg?width=2400",
+     "https://commons.wikimedia.org/wiki/Special:FilePath/Codex_Gigas_fol_290r_Devil.jpg"
+    ],
+    "credit_page": "https://commons.wikimedia.org/wiki/File:Codex_Gigas_fol_290r_Devil.jpg"
+   }
+  ]
+ },
+ {
+  "id": "70-hallstatt-chine",
+  "publish_at": "2026-12-16T18:00:00+01:00",
+  "caption_file": "posts/captions/70-hallstatt-chine.txt",
+  "approved": false,
+  "published_at": null,
+  "media_id": null,
+  "images": [
+   {
+    "sources": [
+     "https://commons.wikimedia.org/wiki/Special:FilePath/Hallstatt_-_8856135370.jpg?width=2400",
+     "https://commons.wikimedia.org/wiki/Special:FilePath/Hallstatt_-_8856135370.jpg"
+    ],
+    "credit_page": "https://commons.wikimedia.org/wiki/File:Hallstatt_-_8856135370.jpg"
+   }
+  ]
+ },
+ {
+  "id": "71-lignes-nazca",
+  "publish_at": "2026-12-17T18:00:00+01:00",
+  "caption_file": "posts/captions/71-lignes-nazca.txt",
+  "approved": false,
+  "published_at": null,
+  "media_id": null,
+  "images": [
+   {
+    "sources": [
+     "https://commons.wikimedia.org/wiki/Special:FilePath/L%C3%ADneas_de_Nazca%2C_Nazca%2C_Per%C3%BA%2C_2015-07-29%2C_DD_52.JPG?width=2400",
+     "https://commons.wikimedia.org/wiki/Special:FilePath/L%C3%ADneas_de_Nazca%2C_Nazca%2C_Per%C3%BA%2C_2015-07-29%2C_DD_52.JPG"
+    ],
+    "credit_page": "https://commons.wikimedia.org/wiki/File:L%C3%ADneas_de_Nazca%2C_Nazca%2C_Per%C3%BA%2C_2015-07-29%2C_DD_52.JPG"
+   }
+  ]
+ },
+ {
+  "id": "72-maison-winchester",
+  "publish_at": "2026-12-18T18:00:00+01:00",
+  "caption_file": "posts/captions/72-maison-winchester.txt",
+  "approved": false,
+  "published_at": null,
+  "media_id": null,
+  "images": [
+   {
+    "sources": [
+     "https://commons.wikimedia.org/wiki/Special:FilePath/Winchester_Mystery_House_2023-07-17_02.jpg?width=2400",
+     "https://commons.wikimedia.org/wiki/Special:FilePath/Winchester_Mystery_House_2023-07-17_02.jpg"
+    ],
+    "credit_page": "https://commons.wikimedia.org/wiki/File:Winchester_Mystery_House_2023-07-17_02.jpg"
+   }
+  ]
+ },
+ {
+  "id": "73-hachiko",
+  "publish_at": "2026-12-19T18:00:00+01:00",
+  "caption_file": "posts/captions/73-hachiko.txt",
+  "approved": false,
+  "published_at": null,
+  "media_id": null,
+  "images": [
+   {
+    "sources": [
+     "https://commons.wikimedia.org/wiki/Special:FilePath/Hachiko_%2849994232413%29.jpg?width=2400",
+     "https://commons.wikimedia.org/wiki/Special:FilePath/Hachiko_%2849994232413%29.jpg"
+    ],
+    "credit_page": "https://commons.wikimedia.org/wiki/File:Hachiko_%2849994232413%29.jpg"
+   }
+  ]
+ },
+ {
+  "id": "74-sigiriya",
+  "publish_at": "2026-12-20T18:00:00+01:00",
+  "caption_file": "posts/captions/74-sigiriya.txt",
+  "approved": false,
+  "published_at": null,
+  "media_id": null,
+  "images": [
+   {
+    "sources": [
+     "https://commons.wikimedia.org/wiki/Special:FilePath/Sigiriya_lion_rock_aerial_%2829448590113%29.jpg?width=2400",
+     "https://commons.wikimedia.org/wiki/Special:FilePath/Sigiriya_lion_rock_aerial_%2829448590113%29.jpg"
+    ],
+    "credit_page": "https://commons.wikimedia.org/wiki/File:Sigiriya_lion_rock_aerial_%2829448590113%29.jpg"
+   }
+  ]
+ },
+ {
+  "id": "75-newgrange",
+  "publish_at": "2026-12-21T18:00:00+01:00",
+  "caption_file": "posts/captions/75-newgrange.txt",
+  "approved": false,
+  "published_at": null,
+  "media_id": null,
+  "images": [
+   {
+    "sources": [
+     "https://commons.wikimedia.org/wiki/Special:FilePath/Entrance_to_Newgrange_passage_tomb.jpg?width=2400",
+     "https://commons.wikimedia.org/wiki/Special:FilePath/Entrance_to_Newgrange_passage_tomb.jpg"
+    ],
+    "credit_page": "https://commons.wikimedia.org/wiki/File:Entrance_to_Newgrange_passage_tomb.jpg"
+   }
+  ]
+ },
+ {
+  "id": "76-guerre-patisseries",
+  "publish_at": "2026-12-22T18:00:00+01:00",
+  "caption_file": "posts/captions/76-guerre-patisseries.txt",
+  "approved": false,
+  "published_at": null,
+  "media_id": null,
+  "images": [
+   {
+    "sources": [
+     "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89pisode_de_l%27exp%C3%A9dition_du_Mexique_en_1838.jpg?width=2400",
+     "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89pisode_de_l%27exp%C3%A9dition_du_Mexique_en_1838.jpg"
+    ],
+    "credit_page": "https://commons.wikimedia.org/wiki/File:%C3%89pisode_de_l%27exp%C3%A9dition_du_Mexique_en_1838.jpg"
+   }
+  ]
+ },
+ {
+  "id": "77-cathedrale-sel",
+  "publish_at": "2026-12-23T18:00:00+01:00",
+  "caption_file": "posts/captions/77-cathedrale-sel.txt",
+  "approved": false,
+  "published_at": null,
+  "media_id": null,
+  "images": [
+   {
+    "sources": [
+     "https://commons.wikimedia.org/wiki/Special:FilePath/Catedral_de_Sal_02.jpg?width=2400",
+     "https://commons.wikimedia.org/wiki/Special:FilePath/Catedral_de_Sal_02.jpg"
+    ],
+    "credit_page": "https://commons.wikimedia.org/wiki/File:Catedral_de_Sal_02.jpg"
+   }
+  ]
+ },
+ {
+  "id": "78-sapin-selestat",
+  "publish_at": "2026-12-24T18:00:00+01:00",
+  "caption_file": "posts/captions/78-sapin-selestat.txt",
+  "approved": false,
+  "published_at": null,
+  "media_id": null,
+  "images": [
+   {
+    "sources": [
+     "https://commons.wikimedia.org/wiki/Special:FilePath/EU-FR-AL-67-S%C3%A9lestat_%C3%89glise_Saint-Georges_01.jpg?width=2400",
+     "https://commons.wikimedia.org/wiki/Special:FilePath/EU-FR-AL-67-S%C3%A9lestat_%C3%89glise_Saint-Georges_01.jpg"
+    ],
+    "credit_page": "https://commons.wikimedia.org/wiki/File:EU-FR-AL-67-S%C3%A9lestat_%C3%89glise_Saint-Georges_01.jpg"
+   }
+  ]
+ },
+ {
+  "id": "79-douce-nuit",
+  "publish_at": "2026-12-25T18:00:00+01:00",
+  "caption_file": "posts/captions/79-douce-nuit.txt",
+  "approved": false,
+  "published_at": null,
+  "media_id": null,
+  "images": [
+   {
+    "sources": [
+     "https://commons.wikimedia.org/wiki/Special:FilePath/Stille-Nacht-Kapelle-Oberndorf_bei_Salzburg.JPG?width=2400",
+     "https://commons.wikimedia.org/wiki/Special:FilePath/Stille-Nacht-Kapelle-Oberndorf_bei_Salzburg.JPG"
+    ],
+    "credit_page": "https://commons.wikimedia.org/wiki/File:Stille-Nacht-Kapelle-Oberndorf_bei_Salzburg.JPG"
+   }
+  ]
+ },
+ {
+  "id": "80-garde-suisse",
+  "publish_at": "2026-12-26T18:00:00+01:00",
+  "caption_file": "posts/captions/80-garde-suisse.txt",
+  "approved": false,
+  "published_at": null,
+  "media_id": null,
+  "images": [
+   {
+    "sources": [
+     "https://commons.wikimedia.org/wiki/Special:FilePath/Swiss_guard_swearing_in.jpg?width=2400",
+     "https://commons.wikimedia.org/wiki/Special:FilePath/Swiss_guard_swearing_in.jpg"
+    ],
+    "credit_page": "https://commons.wikimedia.org/wiki/File:Swiss_guard_swearing_in.jpg"
+   }
+  ]
+ },
+ {
+  "id": "81-grande-muraille",
+  "publish_at": "2026-12-27T18:00:00+01:00",
+  "caption_file": "posts/captions/81-grande-muraille.txt",
+  "approved": false,
+  "published_at": null,
+  "media_id": null,
+  "images": [
+   {
+    "sources": [
+     "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Wall_of_China_July_2006.JPG?width=2400",
+     "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Wall_of_China_July_2006.JPG"
+    ],
+    "credit_page": "https://commons.wikimedia.org/wiki/File:Great_Wall_of_China_July_2006.JPG"
+   }
+  ]
+ },
+ {
+  "id": "82-vasa",
+  "publish_at": "2026-12-28T18:00:00+01:00",
+  "caption_file": "posts/captions/82-vasa.txt",
+  "approved": false,
+  "published_at": null,
+  "media_id": null,
+  "images": [
+   {
+    "sources": [
+     "https://commons.wikimedia.org/wiki/Special:FilePath/Lateral_view_of_the_Vasa_ship%2C_Vasa_Museum%2C_Stockholm%2C_Sweden_julesvernex2.jpg?width=2400",
+     "https://commons.wikimedia.org/wiki/Special:FilePath/Lateral_view_of_the_Vasa_ship%2C_Vasa_Museum%2C_Stockholm%2C_Sweden_julesvernex2.jpg"
+    ],
+    "credit_page": "https://commons.wikimedia.org/wiki/File:Lateral_view_of_the_Vasa_ship%2C_Vasa_Museum%2C_Stockholm%2C_Sweden_julesvernex2.jpg"
+   }
+  ]
+ },
+ {
+  "id": "83-mont-roraima",
+  "publish_at": "2026-12-29T18:00:00+01:00",
+  "caption_file": "posts/captions/83-mont-roraima.txt",
+  "approved": false,
+  "published_at": null,
+  "media_id": null,
+  "images": [
+   {
+    "sources": [
+     "https://commons.wikimedia.org/wiki/Special:FilePath/Roraima3_%2879%29.JPG?width=2400",
+     "https://commons.wikimedia.org/wiki/Special:FilePath/Roraima3_%2879%29.JPG"
+    ],
+    "credit_page": "https://commons.wikimedia.org/wiki/File:Roraima3_%2879%29.JPG"
+   }
+  ]
+ },
+ {
+  "id": "84-cacao-monnaie",
+  "publish_at": "2026-12-30T18:00:00+01:00",
+  "caption_file": "posts/captions/84-cacao-monnaie.txt",
+  "approved": false,
+  "published_at": null,
+  "media_id": null,
+  "images": [
+   {
+    "sources": [
+     "https://commons.wikimedia.org/wiki/Special:FilePath/Theobroma_cacao_%28cacau%29_open_fruit.jpg?width=2400",
+     "https://commons.wikimedia.org/wiki/Special:FilePath/Theobroma_cacao_%28cacau%29_open_fruit.jpg"
+    ],
+    "credit_page": "https://commons.wikimedia.org/wiki/File:Theobroma_cacao_%28cacau%29_open_fruit.jpg"
+   }
+  ]
+ },
+ {
+  "id": "85-douze-raisins",
+  "publish_at": "2026-12-31T18:00:00+01:00",
+  "caption_file": "posts/captions/85-douze-raisins.txt",
+  "approved": false,
+  "published_at": null,
+  "media_id": null,
+  "images": [
+   {
+    "sources": [
+     "https://commons.wikimedia.org/wiki/Special:FilePath/Ensayo_general_....las_doce_campanadas_del_ilustre_y_solemne_reloj_de_la_Puerta_del_Sol_%21%21%21.jpg?width=2400",
+     "https://commons.wikimedia.org/wiki/Special:FilePath/Ensayo_general_....las_doce_campanadas_del_ilustre_y_solemne_reloj_de_la_Puerta_del_Sol_%21%21%21.jpg"
+    ],
+    "credit_page": "https://commons.wikimedia.org/wiki/File:Ensayo_general_....las_doce_campanadas_del_ilustre_y_solemne_reloj_de_la_Puerta_del_Sol_%21%21%21.jpg"
+   }
+  ]
  }
 ]
