@@ -1,24 +1,2 @@
-{
- "bluehole": ["Great Blue Hole Belize aerial", "Great Blue Hole", "Lighthouse Reef Blue Hole"],
- "emeu": ["Dromaius novaehollandiae", "Emu Australia field", "Emu portrait"],
- "cardiff": ["Cardiff Giant Farmers' Museum", "Cardiff Giant Cooperstown", "Cardiff Giant"],
- "londres1666": ["Great Fire of London 1666 painting", "Great Fire of London Lieve Verschuier", "Monument to the Great Fire of London"],
- "hallstatt": ["Hallstatt village lake", "Hallstatt Huizhou Boluo", "Hallstatt China replica"],
- "gigas": ["Codex Gigas devil", "Codex Gigas", "Codex Gigas page 290"],
- "nazca": ["Nazca lines hummingbird", "Nazca Lines monkey aerial", "Nazca lines"],
- "okunoshima": ["Okunoshima rabbits", "Okunoshima rabbit island", "Ōkunoshima"],
- "winchester": ["Winchester Mystery House", "Winchester House San Jose", "Winchester Mystery House stairs"],
- "hachiko": ["Hachiko statue Shibuya", "Hachikō statue", "Hachiko Ueno statue"],
- "sigiriya": ["Sigiriya rock aerial", "Sigiriya Lion Rock", "Sigiriya frescoes"],
- "newgrange": ["Newgrange passage tomb", "Newgrange entrance stone", "Newgrange winter solstice"],
- "patisseries": ["Prise du fort de Saint-Jean d'Ulloa Horace Vernet", "San Juan de Ulúa 1838 painting", "Bombardement Saint-Jean d'Ulloa 1838"],
- "zipaquira": ["Salt Cathedral of Zipaquirá", "Catedral de Sal Zipaquirá cross", "Zipaquirá salt cathedral"],
- "selestat": ["Sélestat Bibliothèque humaniste sapin", "Sélestat église Saint-Georges", "Sélestat Noël sapin"],
- "stillenacht": ["Stille-Nacht-Kapelle Oberndorf", "Silent Night Chapel Oberndorf", "Stille Nacht Kapelle winter"],
- "gardesuisse": ["Swiss Guard Vatican uniform", "Pontifical Swiss Guard", "Guardia Svizzera Pontificia"],
- "muraille": ["Great Wall of China Mutianyu", "Great Wall Jinshanling", "Great Wall of China autumn"],
- "vasa": ["Vasa ship museum Stockholm", "Vasa ship stern", "Vasamuseet Vasa"],
- "roraima": ["Mount Roraima", "Monte Roraima tepui", "Roraima tepui summit"],
- "cacao": ["Codex Mendoza tribute cacao", "Theobroma cacao pods", "Cacao pod open beans"],
- "raisins": ["Puerta del Sol reloj Nochevieja", "uvas Nochevieja", "Real Casa de Correos reloj Puerta del Sol"]
-}
+{"cacao2": ["Theobroma cacao fruit", "Cacao pods tree", "Cocoa pods cut open"],
+ "selestat2": ["Sélestat sapin de Noël suspendu", "Selestat Christmas tree hanging church", "Sélestat marché de Noël"]}
