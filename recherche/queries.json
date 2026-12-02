@@ -1,3 +1,9 @@
 {
- "hamelin2": ["Moersperg Rattenfänger 1592", "insource:Moersperg Hameln", "Rattenfänger Hameln Aquarell 1592", "Rattenfängerhaus Hameln", "Hameln Rattenfänger Glasfenster Marktkirche"]
+ "loretto": ["Loretto Chapel staircase", "Loretto Chapel spiral staircase Santa Fe", "Miraculous Staircase Loretto"],
+ "gibraltar": ["Barbary macaque Gibraltar", "Macaca sylvanus Gibraltar Upper Rock", "Gibraltar apes"],
+ "natron": ["Lake Natron flamingos", "Lake Natron", "Lake Natron aerial"],
+ "aubert": ["Crâne de saint Aubert", "Saint-Gervais d'Avranches crâne Aubert", "Mont Saint-Michel aerial", "Mont-Saint-Michel vu du ciel"],
+ "sagrada": ["Sagrada Familia 2023", "Sagrada Família towers", "Sagrada Familia nave interior"],
+ "bran": ["Bran Castle", "Castelul Bran", "Bran Castle autumn"],
+ "uyuni": ["Train cemetery Uyuni", "Cementerio de trenes Uyuni", "Uyuni train graveyard"]
 }
