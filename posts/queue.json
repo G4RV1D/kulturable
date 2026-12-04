@@ -1159,8 +1159,8 @@
     "publish_at": "2026-12-04T18:00:00+01:00",
     "caption_file": "posts/captions/58-singes-gibraltar.txt",
     "approved": true,
-    "published_at": null,
-    "media_id": null,
+    "published_at": "2026-12-04T17:00:48+00:00",
+    "media_id": "18120127327824620",
     "images": [
       {
         "sources": [
@@ -1169,7 +1169,9 @@
         ],
         "credit_page": "https://commons.wikimedia.org/wiki/File:Gibraltar_Barbary_Macaques_BW_2015-10-26_14-07-28.jpg"
       }
-    ]
+    ],
+    "story_media_id": "17891214342623943",
+    "story_published_at": "2026-12-04T17:01:09+00:00"
   },
   {
     "id": "59-lac-natron",
