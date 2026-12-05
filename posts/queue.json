@@ -1178,8 +1178,8 @@
     "publish_at": "2026-12-05T18:00:00+01:00",
     "caption_file": "posts/captions/59-lac-natron.txt",
     "approved": true,
-    "published_at": null,
-    "media_id": null,
+    "published_at": "2026-12-05T17:00:46+00:00",
+    "media_id": "17920961622516355",
     "images": [
       {
         "sources": [
@@ -1188,7 +1188,9 @@
         ],
         "credit_page": "https://commons.wikimedia.org/wiki/File:Flamingos_at_Lake_Natron,_Tanzania.jpg"
       }
-    ]
+    ],
+    "story_media_id": "17963400663080704",
+    "story_published_at": "2026-12-05T17:01:04+00:00"
   },
   {
     "id": "60-mont-saint-michel",
