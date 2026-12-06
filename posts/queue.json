@@ -1197,8 +1197,8 @@
     "publish_at": "2026-12-06T18:00:00+01:00",
     "caption_file": "posts/captions/60-mont-saint-michel.txt",
     "approved": true,
-    "published_at": null,
-    "media_id": null,
+    "published_at": "2026-12-06T17:00:47+00:00",
+    "media_id": "18101905130119088",
     "images": [
       {
         "sources": [
@@ -1207,7 +1207,9 @@
         ],
         "credit_page": "https://commons.wikimedia.org/wiki/File:Mont_Saint_Michel_at_sunset,_April_2025.jpg"
       }
-    ]
+    ],
+    "story_media_id": "18082888775415533",
+    "story_published_at": "2026-12-06T17:01:03+00:00"
   },
   {
     "id": "61-sagrada-familia",
