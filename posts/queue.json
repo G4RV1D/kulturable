@@ -1254,8 +1254,8 @@
     "publish_at": "2026-12-09T18:00:00+01:00",
     "caption_file": "posts/captions/63-cimetiere-trains.txt",
     "approved": true,
-    "published_at": null,
-    "media_id": null,
+    "published_at": "2026-12-09T17:00:54+00:00",
+    "media_id": "17926555869457850",
     "images": [
       {
         "sources": [
@@ -1264,7 +1264,9 @@
         ],
         "credit_page": "https://commons.wikimedia.org/wiki/File:02-Train-Cemetery-Uyuni-nX-4.jpg"
       }
-    ]
+    ],
+    "story_media_id": "18156774244551632",
+    "story_published_at": "2026-12-09T17:01:22+00:00"
   },
   {
     "id": "64-grand-trou-bleu",
