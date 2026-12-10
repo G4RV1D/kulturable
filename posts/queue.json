@@ -1273,8 +1273,8 @@
     "publish_at": "2026-12-10T18:00:00+01:00",
     "caption_file": "posts/captions/64-grand-trou-bleu.txt",
     "approved": true,
-    "published_at": null,
-    "media_id": null,
+    "published_at": "2026-12-10T17:00:56+00:00",
+    "media_id": "18654839836045409",
     "images": [
       {
         "sources": [
@@ -1283,7 +1283,9 @@
         ],
         "credit_page": "https://commons.wikimedia.org/wiki/File:Belize_Blue_Hole_%28TMP%29_%2816912331906%29.jpg"
       }
-    ]
+    ],
+    "story_media_id": "18088959092710283",
+    "story_published_at": "2026-12-10T17:01:15+00:00"
   },
   {
     "id": "65-guerre-des-emeus",
