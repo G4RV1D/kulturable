@@ -1311,8 +1311,8 @@
     "publish_at": "2026-12-12T18:00:00+01:00",
     "caption_file": "posts/captions/66-geant-cardiff.txt",
     "approved": true,
-    "published_at": null,
-    "media_id": null,
+    "published_at": "2026-12-12T17:00:54+00:00",
+    "media_id": "18142382482641528",
     "images": [
       {
         "sources": [
@@ -1321,7 +1321,9 @@
         ],
         "credit_page": "https://commons.wikimedia.org/wiki/File:The_Cardiff_Giant_%288923364469%29.jpg"
       }
-    ]
+    ],
+    "story_media_id": "18133244392879577",
+    "story_published_at": "2026-12-12T17:01:22+00:00"
   },
   {
     "id": "67-incendie-londres",
