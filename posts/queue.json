@@ -1330,8 +1330,8 @@
     "publish_at": "2026-12-13T18:00:00+01:00",
     "caption_file": "posts/captions/67-incendie-londres.txt",
     "approved": true,
-    "published_at": null,
-    "media_id": null,
+    "published_at": "2026-12-13T17:00:49+00:00",
+    "media_id": "18110521160200067",
     "images": [
       {
         "sources": [
@@ -1340,7 +1340,9 @@
         ],
         "credit_page": "https://commons.wikimedia.org/wiki/File:Verschuier-fire.jpg"
       }
-    ]
+    ],
+    "story_media_id": "18118888088141293",
+    "story_published_at": "2026-12-13T17:01:12+00:00"
   },
   {
     "id": "68-okunoshima",
