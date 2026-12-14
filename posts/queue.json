@@ -1349,8 +1349,8 @@
     "publish_at": "2026-12-14T18:00:00+01:00",
     "caption_file": "posts/captions/68-okunoshima.txt",
     "approved": true,
-    "published_at": null,
-    "media_id": null,
+    "published_at": "2026-12-14T17:00:56+00:00",
+    "media_id": "18134849854866037",
     "images": [
       {
         "sources": [
@@ -1359,7 +1359,9 @@
         ],
         "credit_page": "https://commons.wikimedia.org/wiki/File:Rabbits_of_Okunoshima%2C_March_2019.jpg"
       }
-    ]
+    ],
+    "story_media_id": "18120628880151973",
+    "story_published_at": "2026-12-14T17:01:16+00:00"
   },
   {
     "id": "69-codex-gigas",
