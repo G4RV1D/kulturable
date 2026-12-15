@@ -1368,8 +1368,8 @@
     "publish_at": "2026-12-15T18:00:00+01:00",
     "caption_file": "posts/captions/69-codex-gigas.txt",
     "approved": true,
-    "published_at": null,
-    "media_id": null,
+    "published_at": "2026-12-15T17:00:47+00:00",
+    "media_id": "18096918278227620",
     "images": [
       {
         "sources": [
@@ -1378,7 +1378,9 @@
         ],
         "credit_page": "https://commons.wikimedia.org/wiki/File:Codex_Gigas_fol_290r_Devil.jpg"
       }
-    ]
+    ],
+    "story_media_id": "18119057915162635",
+    "story_published_at": "2026-12-15T17:01:10+00:00"
   },
   {
     "id": "70-hallstatt-chine",
