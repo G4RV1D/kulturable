@@ -1387,8 +1387,8 @@
     "publish_at": "2026-12-16T18:00:00+01:00",
     "caption_file": "posts/captions/70-hallstatt-chine.txt",
     "approved": true,
-    "published_at": null,
-    "media_id": null,
+    "published_at": "2026-12-16T17:00:55+00:00",
+    "media_id": "17939103630418422",
     "images": [
       {
         "sources": [
@@ -1397,7 +1397,9 @@
         ],
         "credit_page": "https://commons.wikimedia.org/wiki/File:Hallstatt_-_8856135370.jpg"
       }
-    ]
+    ],
+    "story_media_id": "18001623524834868",
+    "story_published_at": "2026-12-16T17:01:23+00:00"
   },
   {
     "id": "71-lignes-nazca",
