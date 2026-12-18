@@ -1425,8 +1425,8 @@
     "publish_at": "2026-12-18T18:00:00+01:00",
     "caption_file": "posts/captions/72-maison-winchester.txt",
     "approved": true,
-    "published_at": null,
-    "media_id": null,
+    "published_at": "2026-12-18T17:00:52+00:00",
+    "media_id": "18135996391878923",
     "images": [
       {
         "sources": [
@@ -1435,7 +1435,9 @@
         ],
         "credit_page": "https://commons.wikimedia.org/wiki/File:Winchester_Mystery_House_2023-07-17_02.jpg"
       }
-    ]
+    ],
+    "story_media_id": "18116461808232111",
+    "story_published_at": "2026-12-18T17:01:19+00:00"
   },
   {
     "id": "73-hachiko",
