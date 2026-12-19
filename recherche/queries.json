@@ -1,16 +1,8 @@
 {
- "roussillon": ["Château de Roussillon Isère", "Roussillon Isère château Renaissance", "Château de Roussillon"],
- "petra": ["Petra Al-Khazneh", "Treasury Petra Jordan", "Petra Monastery Ad Deir"],
- "narval": ["Coronation Chair Rosenborg narwhal", "Rosenborg throne narwhal tusk", "Danish throne narwhal"],
- "gevaudan": ["Bête du Gévaudan gravure", "Beast of Gévaudan engraving coloured", "Bête du Gévaudan"],
- "calmar": ["Giant squid Architeuthis NOAA 2019", "Architeuthis dux", "Giant squid specimen"],
- "otzi": ["Ötzi reconstruction Kennis", "Ötzi Südtiroler Archäologiemuseum", "Oetzi the iceman reconstruction"],
- "toutankhamon": ["Tutankhamun mask Egyptian Museum", "Tutankhamun golden mask", "Tutankhamun burial mask"],
- "tajmahal": ["Taj Mahal sunrise", "Taj Mahal from Mehtab Bagh", "Taj Mahal reflection"],
- "olmeque": ["Olmec colossal head La Venta", "Olmec head Xalapa museum", "Colossal head San Lorenzo"],
- "krakatoa": ["Krakatoa Royal Society 1888 sunset", "Krakatoa eruption lithograph 1888", "Anak Krakatau eruption"],
- "carcassonne": ["Cité de Carcassonne aerial", "Carcassonne Cité remparts", "Carcassonne fortified city"],
- "bousier": ["Dung beetle rolling ball", "Scarabaeus ball rolling", "dung beetle ball"],
- "mozart": ["Mozart portrait Barbara Krafft", "Wolfgang Amadeus Mozart portrait", "Mozart Requiem autograph"],
- "athos": ["Mount Athos monastery Simonopetra", "Simonos Petra", "Mount Athos Great Lavra"]
+ "gevaudan": ["Bête du Gévaudan gravure", "Bête du Gévaudan"],
+ "calmar": ["Architeuthis dux", "Giant squid NOAA"],
+ "otzi": ["Ötzi reconstruction", "Oetzi Archäologiemuseum Bozen"],
+ "toutankhamon": ["Tutankhamun mask", "Tutankhamun golden mask"],
+ "tajmahal": ["Taj Mahal sunrise", "Taj Mahal from Mehtab Bagh"],
+ "olmeque": ["Olmec colossal head", "Olmec head La Venta park"]
 }
