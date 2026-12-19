@@ -1,8 +1,8 @@
 {
- "gevaudan": ["Bête du Gévaudan gravure", "Bête du Gévaudan"],
- "calmar": ["Architeuthis dux", "Giant squid NOAA"],
- "otzi": ["Ötzi reconstruction", "Oetzi Archäologiemuseum Bozen"],
- "toutankhamon": ["Tutankhamun mask", "Tutankhamun golden mask"],
- "tajmahal": ["Taj Mahal sunrise", "Taj Mahal from Mehtab Bagh"],
- "olmeque": ["Olmec colossal head", "Olmec head La Venta park"]
+ "toutankhamon": ["Tutankhamun Egyptian Museum Cairo mask", "Masque de Toutânkhamon"],
+ "krakatoa": ["Krakatoa eruption 1883 lithograph", "Anak Krakatau"],
+ "carcassonne": ["Carcassonne Cité", "Cité de Carcassonne"],
+ "bousier": ["Dung beetle ball", "Scarabaeus sacer"],
+ "mozart": ["Mozart Barbara Krafft", "Wolfgang Amadeus Mozart"],
+ "machu": ["Machu Picchu", "Machu Picchu Huayna Picchu"]
 }
