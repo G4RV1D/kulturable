@@ -1463,8 +1463,8 @@
     "publish_at": "2026-12-20T18:00:00+01:00",
     "caption_file": "posts/captions/74-sigiriya.txt",
     "approved": true,
-    "published_at": null,
-    "media_id": null,
+    "published_at": "2026-12-20T17:01:12+00:00",
+    "media_id": "18215793643317884",
     "images": [
       {
         "sources": [
@@ -1473,7 +1473,9 @@
         ],
         "credit_page": "https://commons.wikimedia.org/wiki/File:Sigiriya_lion_rock_aerial_%2829448590113%29.jpg"
       }
-    ]
+    ],
+    "story_media_id": "18116675372267324",
+    "story_published_at": "2026-12-20T17:01:39+00:00"
   },
   {
     "id": "75-newgrange",
