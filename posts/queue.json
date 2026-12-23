@@ -1520,8 +1520,8 @@
     "publish_at": "2026-12-23T18:00:00+01:00",
     "caption_file": "posts/captions/77-cathedrale-sel.txt",
     "approved": true,
-    "published_at": null,
-    "media_id": null,
+    "published_at": "2026-12-23T17:00:53+00:00",
+    "media_id": "18020224499978418",
     "images": [
       {
         "sources": [
@@ -1530,7 +1530,9 @@
         ],
         "credit_page": "https://commons.wikimedia.org/wiki/File:Catedral_de_Sal_02.jpg"
       }
-    ]
+    ],
+    "story_media_id": "18403134214227544",
+    "story_published_at": "2026-12-23T17:01:20+00:00"
   },
   {
     "id": "78-sapin-selestat",
