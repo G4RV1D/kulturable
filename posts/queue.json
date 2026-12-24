@@ -1539,8 +1539,8 @@
     "publish_at": "2026-12-24T18:00:00+01:00",
     "caption_file": "posts/captions/78-sapin-selestat.txt",
     "approved": true,
-    "published_at": null,
-    "media_id": null,
+    "published_at": "2026-12-24T17:00:54+00:00",
+    "media_id": "17919885711560855",
     "images": [
       {
         "sources": [
@@ -1549,7 +1549,9 @@
         ],
         "credit_page": "https://commons.wikimedia.org/wiki/File:EU-FR-AL-67-S%C3%A9lestat_%C3%89glise_Saint-Georges_01.jpg"
       }
-    ]
+    ],
+    "story_media_id": "17970313155249222",
+    "story_published_at": "2026-12-24T17:01:20+00:00"
   },
   {
     "id": "79-douce-nuit",
