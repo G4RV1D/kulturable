@@ -1577,8 +1577,8 @@
     "publish_at": "2026-12-26T18:00:00+01:00",
     "caption_file": "posts/captions/80-garde-suisse.txt",
     "approved": true,
-    "published_at": null,
-    "media_id": null,
+    "published_at": "2026-12-26T17:00:53+00:00",
+    "media_id": "18115828085290953",
     "images": [
       {
         "sources": [
@@ -1587,7 +1587,9 @@
         ],
         "credit_page": "https://commons.wikimedia.org/wiki/File:Swiss_guard_swearing_in.jpg"
       }
-    ]
+    ],
+    "story_media_id": "18179946730454414",
+    "story_published_at": "2026-12-26T17:01:19+00:00"
   },
   {
     "id": "81-grande-muraille",
