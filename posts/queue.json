@@ -1615,8 +1615,8 @@
     "publish_at": "2026-12-28T18:00:00+01:00",
     "caption_file": "posts/captions/82-vasa.txt",
     "approved": true,
-    "published_at": null,
-    "media_id": null,
+    "published_at": "2026-12-28T17:00:55+00:00",
+    "media_id": "18136397891499407",
     "images": [
       {
         "sources": [
@@ -1625,7 +1625,9 @@
         ],
         "credit_page": "https://commons.wikimedia.org/wiki/File:Lateral_view_of_the_Vasa_ship%2C_Vasa_Museum%2C_Stockholm%2C_Sweden_julesvernex2.jpg"
       }
-    ]
+    ],
+    "story_media_id": "18075680564788149",
+    "story_published_at": "2026-12-28T17:01:22+00:00"
   },
   {
     "id": "83-mont-roraima",
