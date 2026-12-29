@@ -1634,8 +1634,8 @@
     "publish_at": "2026-12-29T18:00:00+01:00",
     "caption_file": "posts/captions/83-mont-roraima.txt",
     "approved": true,
-    "published_at": null,
-    "media_id": null,
+    "published_at": "2026-12-29T17:00:55+00:00",
+    "media_id": "18154881709570867",
     "images": [
       {
         "sources": [
@@ -1644,7 +1644,9 @@
         ],
         "credit_page": "https://commons.wikimedia.org/wiki/File:Roraima3_%2879%29.JPG"
       }
-    ]
+    ],
+    "story_media_id": "17965235289012306",
+    "story_published_at": "2026-12-29T17:01:21+00:00"
   },
   {
     "id": "84-cacao-monnaie",
