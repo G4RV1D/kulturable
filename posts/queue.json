@@ -1691,8 +1691,8 @@
     "publish_at": "2027-01-01T18:00:00+01:00",
     "caption_file": "posts/captions/86-edit-roussillon.txt",
     "approved": true,
-    "published_at": null,
-    "media_id": null,
+    "published_at": "2027-01-01T17:01:18+00:00",
+    "media_id": "18478437556184247",
     "images": [
       {
         "sources": [
@@ -1701,7 +1701,9 @@
         ],
         "credit_page": "https://commons.wikimedia.org/wiki/File:Roussillon_38_chateau_aile_ouest_office_tourisme.jpg"
       }
-    ]
+    ],
+    "story_media_id": "17918853093475782",
+    "story_published_at": "2027-01-01T17:01:41+00:00"
   },
   {
     "id": "87-petra",
