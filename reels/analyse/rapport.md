@@ -1,6 +1,6 @@
 # Analyse des Reels Kulturable
 
-*Généré le 2027-01-01 à 21:16 UTC par `scripts/reels_analyse.py`. Tableau de bord visuel : `reels/analyse/tableau.html`.*
+*Généré le 2027-01-02 à 19:20 UTC par `scripts/reels_analyse.py`. Tableau de bord visuel : `reels/analyse/tableau.html`.*
 
 ## En bref
 
