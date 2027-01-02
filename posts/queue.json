@@ -1710,8 +1710,8 @@
     "publish_at": "2027-01-02T18:00:00+01:00",
     "caption_file": "posts/captions/87-petra.txt",
     "approved": true,
-    "published_at": null,
-    "media_id": null,
+    "published_at": "2027-01-02T17:01:32+00:00",
+    "media_id": "18660648985003170",
     "images": [
       {
         "sources": [
@@ -1720,7 +1720,9 @@
         ],
         "credit_page": "https://commons.wikimedia.org/wiki/File:The_Treasury%2C_Petra%2C_Jordan1.jpg"
       }
-    ]
+    ],
+    "story_media_id": "18139296826747359",
+    "story_published_at": "2027-01-02T17:01:59+00:00"
   },
   {
     "id": "88-bete-gevaudan",
